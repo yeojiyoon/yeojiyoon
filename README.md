@@ -54,17 +54,7 @@
 	</p>
  </div> 
 
-## 
- **Blog**
-  <div align=left> 
-	<p>
-		<a href="https://velog.io/@yeojiyoon"><img src="https://img.shields.io/badge/Tech blog-20C997?style=flat-square&logo=Velog&&logoColor=white"/></a>
-	</p>
- </div> 
 
  ##
  ### ETC.
- 
-[![Solved.ac Profile](http://mazassumnida.wtf/api/v2/generate_badge?boj=kkachi6096)](https://solved.ac/kkachi6096/)
-
 
